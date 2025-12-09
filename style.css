@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Jersey+10&family=Pixelify+Sans:wght@400..700&display=swap');
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #D768FF;
+    margin: 0;
+    padding: 8% 25%;
+    height: 100vh;
+    font-family: "Instrument Sans", sans-serif;
+    color: #373737;
+}
+
+                    /*  WELCOME PAGE DESIGN */
+
+header{
+    background-color: #FF8838;
+    text-align: center;
+    border-radius: 3em;
+    height: 60vh;
+    padding: 1em 0;
+    margin: auto;
+    overflow: hidden;
+    animation: reveal-down 2s;
+}
+
+/* DIGITS */
+h1{
+    font-family: "Jersey 10", monospace;
+    color: #72FF4B;
+    margin: auto;
+    font-size: 4em;
+    letter-spacing: .1em;
+    overflow: hidden;
+    border-right: 2px solid #FF8838;
+    width: min-content;
+    white-space: nowrap;
+    animation: typing 1.5s steps(1,end), blink-caret 1s step-end infinite 1.5s, blink-caret .25s step-end 6;
+}
+
+.h1-bg{
+    background-color: #373737;
+    padding: 3% 0;
+    margin: auto;
+    border-radius: .5em;
+    width: 75%;
+}
+
+#play-button{
+    background-color: #373737;
+    border: none;
+    border: 3px solid #373737;
+    color: #FF8838;
+    font-size: 2em;
+    font-weight: 600;
+    width: 10rem;
+    height: 4rem;
+    border-radius: 3em;
+}
+
+#how-to-button{
+    background-color: transparent;
+    border: 3px solid #373737;
+    color: #373737;
+    font-size: 1.5em;
+    font-weight: 600;
+    width: 10rem;
+    height: 4rem;
+    border-radius: 3em;
+}
+
+#buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15% 0;
+    gap: 10%;
+    animation: reveal-down .5s linear 5s;
+}
+
+
+                    /* GAME DESIGN */
+main{
+    display: none;
+    background-color: #FF8838;
+    width: 100%;
+    border-radius: 100em;
+    height: 100%;
+}
+
+                    /* ANIMATIONS */
+
+@keyframes typing {
+  0% {width: 0}
+  16%{width: 6%}
+  33% {width: 9%}
+  49% {width: 15%}
+  66% {width: 18%}
+  80% {width: 22.5%}
+  100% {width: 30%}
+}
+
+/* The typewriter cursor effect */
+@keyframes blink-caret {
+  0% {border-color: transparent}
+  50% {border-color:#FF8838}
+  100% {border-color: transparent}
+}
+
+@keyframes reveal-down{
+    0% {height: 10vh;}
+    100% {height: 60vh;}
+}
