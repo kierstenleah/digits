@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src = 'script.js' defer></script>
+    <title>digits-play</title>
+</head>
+<body style="padding:0%">
+    <main>
+        <div id="circle"></div>
+        <h3>combine the numbers below to make the target number:</h3>
+        <div class="h1-bg">
+            <h1 id="target-number">123</h1>
+        </div>
+        <div id="numbers">
+            <ul>
+                <li class="number">00</li>
+                <li class="number">00</li>
+                <li class="number">00</li>
+            </ul>
+            <ul>
+                <li class="number">00</li>
+                <li class="number">00</li>
+                <li class="number">00</li>
+            </ul>
+        </div>
+        <div id="operations">
+            <ul>
+                <li class="operand" id="undo">+</li>
+                <li class="operand" id="add">+</li>
+                <li class="operand" id="subtract">-</li>
+                <li class="operand" id="multiply">x</li>
+                <li class="operand" id="divide">%</li>
+            </ul>
+        </div>
+        <div id="working-operations">
+            <h4>operations will appear here</h4>
+        </div>
+        <div id="help">
+            <p>need help? check out the tutorial!</p>
+            <button id="how-to-button" onclick="document.location='tutorial.html'">how to play</button>
+            </div>
+    </main>
+    
+</body>
+</html>

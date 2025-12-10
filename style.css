@@ -11,13 +11,15 @@ body{
     height: 100vh;
     font-family: "Instrument Sans", sans-serif;
     color: #373737;
+    overflow: hidden;
+    position: relative;
+    text-align: center;
 }
 
                     /*  WELCOME PAGE DESIGN */
 
 header{
     background-color: #FF8838;
-    text-align: center;
     border-radius: 3em;
     height: 60vh;
     padding: 1em 0;
@@ -27,6 +29,12 @@ header{
 }
 
 /* DIGITS */
+
+h2{
+    margin: 0;
+    padding: 5%;
+}
+
 h1{
     font-family: "Jersey 10", monospace;
     color: #72FF4B;
@@ -58,17 +66,19 @@ h1{
     width: 10rem;
     height: 4rem;
     border-radius: 3em;
+    transition: all .3s
 }
 
 #how-to-button{
     background-color: transparent;
-    border: 3px solid #373737;
+    border: 6px solid #373737;
     color: #373737;
     font-size: 1.5em;
     font-weight: 600;
     width: 10rem;
     height: 4rem;
     border-radius: 3em;
+    transition: all .3s;
 }
 
 #buttons{
@@ -77,17 +87,95 @@ h1{
     align-items: center;
     padding: 15% 0;
     gap: 10%;
-    animation: reveal-down .5s linear 5s;
+}
+
+#play-button:hover, #how-to-button:hover{
+    width: 15rem;
+}
+
+footer{
+    position: fixed;
+    margin: auto;
+    bottom: 10%;
+    left: 10%;
+    right: 10%;
 }
 
 
                     /* GAME DESIGN */
 main{
-    display: none;
-    background-color: #FF8838;
-    width: 100%;
+    margin: auto;
+    width: 65vh;
+    height: 65vh;
+    padding: 5% 0;
+}
+
+#circle{
+    background-image: linear-gradient(#FF8838, #FF8838);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 120vh;
     border-radius: 100em;
-    height: 100%;
+    height: 120vh;
+    z-index: -1;
+}
+
+main h1{
+    border-color: transparent;
+    animation: none;
+}
+
+ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+}
+
+li{
+    border-radius: 10vh;
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2em;
+    font-weight: 800;
+}
+
+#numbers{
+    padding: 5% 0 0 0;
+}
+
+#numbers li{
+    border: 5px solid #373737;
+    width: 10vh;
+    height: 10vh;
+    margin: 0 2%;
+}
+
+#operations li{
+    width: 7vh;
+    height: 7vh;
+    background-color: #373737;
+    color: #FF8838;
+    margin: 0 1%;
+}
+
+#help{
+    display: flex;
+    gap: 5%;
+    align-items: center;
+    justify-content: center;
+    padding-top: 20%;
+}
+
+main #how-to-button{
+    font-size: 1em;
+    width: 8rem;
+    height:min-content;
+    border-width: 3px;
 }
 
                     /* ANIMATIONS */
