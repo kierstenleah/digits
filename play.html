@@ -16,33 +16,36 @@
         </div>
         <div id="numbers">
             <ul>
-                <li class="number">00</li>
-                <li class="number">00</li>
-                <li class="number">00</li>
+                <li class="number">1</li>
+                <li class="number">2</li>
+                <li class="number">3</li>
             </ul>
             <ul>
-                <li class="number">00</li>
-                <li class="number">00</li>
-                <li class="number">00</li>
+                <li class="number">4</li>
+                <li class="number">5</li>
+                <li class="number">6</li>
             </ul>
         </div>
         <div id="operations">
-            <ul>
-                <li class="operand" id="undo">+</li>
-                <li class="operand" id="add">+</li>
-                <li class="operand" id="subtract">-</li>
-                <li class="operand" id="multiply">x</li>
-                <li class="operand" id="divide">%</li>
-            </ul>
+            <input type="radio" id="undo" name="operand" value="undo"/>
+            <label for="undo">⌫</label>
+            <input type="radio" id="add" name="operand" value="add"/>
+            <label for="add">+</label>
+            <input type="radio" id="subtract" name="operand" value="subtract"/>
+            <label for="subtract">-</label>
+            <input type="radio" id="multiply" name="operand" value="multiply"/>
+            <label for="multiply">×</label>
+            <input type="radio" id="divide" name="operand" value="divide"/>
+            <label for="divide">÷</label>
         </div>
         <div id="working-operations">
-            <h4>operations will appear here</h4>
+            <h3 id="line1">operations will appear here</h3>
         </div>
-        <div id="help">
-            <p>need help? check out the tutorial!</p>
-            <button id="how-to-button" onclick="document.location='tutorial.html'">how to play</button>
-            </div>
+        
     </main>
-    
+    <div id="help">
+        <p>need help? check out the tutorial!</p>
+        <button id="how-to-button" onclick="document.location='tutorial.html'">how to play</button>
+    </div>
 </body>
 </html>
