@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <script src = 'script.js' defer></script>
+    <script src = 'gameMaker.js' defer></script>
     <title>digits-play</title>
 </head>
 <body style="padding:0%">
@@ -12,34 +13,37 @@
         <div id="circle"></div>
         <h3>combine the numbers below to make the target number:</h3>
         <div class="h1-bg">
-            <h1 id="target-number">123</h1>
+            <h1 id="target-number"></h1>
         </div>
         <div id="numbers">
             <ul>
-                <li class="number">1</li>
-                <li class="number">2</li>
-                <li class="number">3</li>
+                <li class="number"></li>
+                <li class="number"></li>
+                <li class="number"></li>
             </ul>
             <ul>
-                <li class="number">4</li>
-                <li class="number">5</li>
-                <li class="number">6</li>
+                <li class="number"></li>
+                <li class="number"></li>
+                <li class="number"></li>
             </ul>
         </div>
         <div id="operations">
             <input type="radio" id="undo" name="operand" value="undo"/>
-            <label for="undo">⌫</label>
+            <label for="undo"><img src="svg/undo.svg"></label>
             <input type="radio" id="add" name="operand" value="add"/>
-            <label for="add">+</label>
+            <label for="add"><img src="svg/plus.svg"></label>
             <input type="radio" id="subtract" name="operand" value="subtract"/>
-            <label for="subtract">-</label>
+            <label for="subtract"><img src="svg/minus.svg"></label>
             <input type="radio" id="multiply" name="operand" value="multiply"/>
-            <label for="multiply">×</label>
+            <label for="multiply"><img src="svg/times.svg"></label>
             <input type="radio" id="divide" name="operand" value="divide"/>
-            <label for="divide">÷</label>
+            <label for="divide"><img src="svg/divide.svg"></label>
         </div>
         <div id="working-operations">
             <h3 id="line1">operations will appear here</h3>
+        </div>
+        <div>
+            <button id="new_game">new game</button>
         </div>
         
     </main>
@@ -47,5 +51,6 @@
         <p>need help? check out the tutorial!</p>
         <button id="how-to-button" onclick="document.location='tutorial.html'">how to play</button>
     </div>
+   
 </body>
 </html>

@@ -4,16 +4,13 @@ const addBtn = document.getElementById('add');
 const subtractBtn = document.getElementById('subtract');
 const multiplyBtn = document.getElementById('multiply');
 const divideBtn = document.getElementById('divide');
-const operators = [addBtn, subtractBtn, multiplyBtn, divideBtn]
 const line1 = document.getElementById('line1');
 
-
-
-let targetNum = Number(document.getElementById('target-number').textContent);
+let targetNum = document.getElementById('target-number');
 let numbersArray = [...document.getElementsByClassName('number')];
 
 let string,num1Element,num2Element,operand;
-const elementArray = [];
+let elementArray = [];
 let currLine=[];
 let num=[0];
 
@@ -83,6 +80,7 @@ undoBtn.addEventListener('click',()=>{
         currLine.pop();
         num.pop();
         num1Element = elementArray[elementArray.length-2];
+        num2Element = elementArray[elementArray.length-1];
     } else if(num[num.length-1]!=0){
         currLine[currLine.length-1].textContent=num[num.length-1];
         operand=undefined;
@@ -116,6 +114,8 @@ function unselectNum(numElement){
             currLine[currLine.length-1].textContent='';
             num.pop();
             num1Element=elementArray[elementArray.length-2];
+            currLine[currLine.length-1].remove()
+            currLine.pop();
         } else if(num[num.length-1]>0 && operand!=undefined){
             num.push(Number(numbersArray[i].textContent));
             num2Element = numbersArray[i];
@@ -177,9 +177,9 @@ function checkTotal(){
     if(num2Element.textContent<=0 || Number.isInteger(Number(num2Element.textContent))===false){
         operand=undefined;
         currLine[currLine.length-1].textContent=num[num.length-2];
-        num2Element.textContent=num[num.length-1]
+        num2Element.textContent=num[num.length-1];
         num.pop();
-    } else if(Number(num2Element.textContent)===targetNum){
+    } else if(Number(num2Element.textContent)===Number(targetNum.textContent)){
         let operations = operationBox.querySelectorAll('h4');
         for(let i=0; i<operations.length; i++){
             operations[i].remove();
@@ -189,6 +189,7 @@ function checkTotal(){
         num=[0];
         selectNum(num2Element);
         animate(num1Element, num2Element);
+        newGameBtn.style.visibility = 'visible';
     } else{
     currLine[currLine.length-1].textContent = num[num.length-2]+string+num[num.length-1]+' = '+ num2Element.textContent;
     num.push(0);
@@ -198,6 +199,8 @@ function checkTotal(){
     elementArray.push(num1Element, num2Element);
     }
 };
+
+
 
               // ANIMATIONS
 function animate(num1, num2){

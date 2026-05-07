@@ -6,7 +6,7 @@
 
 body{
     background-color: #D768FF;
-    margin: 0;
+    margin: auto;
     padding: 8% 25%;
     height: 100vh;
     font-family: "Instrument Sans", sans-serif;
@@ -57,6 +57,7 @@ h1{
 }
 
 #play-button{
+    text-decoration: none;
     background-color: #373737;
     border: 3px solid #373737;
     color: #FF8838;
@@ -65,7 +66,8 @@ h1{
     width: 10rem;
     height: 4rem;
     border-radius: 3em;
-    transition: all .3s
+    transition: all .3s;
+    padding-top: .2em;
 }
 
 #how-to-button{
@@ -78,9 +80,11 @@ h1{
     height: 4rem;
     border-radius: 3em;
     transition: all .3s;
+    padding-top: .3em;
 }
 
 #buttons{
+    text-decoration: none;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -112,9 +116,11 @@ main{
 #circle{
     background-image: linear-gradient(#FF8838, #FF8838);
     position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
     width: 120vh;
     border-radius: 100em;
     height: 120vh;
@@ -164,9 +170,15 @@ li, #operations label{
     width: 7vh;
     height: 7vh;
     background-color: #373737;
-    color: #FF8838;
     margin: 0 1%;
-    font-size:1.75em;
+}
+
+#operations label img{
+    width: 1em;
+}
+
+#operations ::selection{
+    background-color: transparent;
 }
 
 #working-operations{
@@ -189,6 +201,28 @@ li, #operations label{
     width: 8rem;
     height:min-content;
     border-width: 3px;
+}
+
+#new_game{
+    background-color: #D768FF;
+    color: #373737;
+    width: 10em;
+    height: 3em;
+    border-radius: 6em;
+    font-weight: 800;
+    box-shadow: -3px 3px 0px #373737;
+    border: 1px solid #373737;
+    visibility: hidden;
+}
+
+#new_game:hover{
+    box-shadow: -6px 6px 0px #373737;
+    transform: translate(3px, -3px);
+    transition: all .3s;
+}
+
+#new_game:active{
+    background-color:#a456c0
 }
 
                     /* ANIMATIONS */
